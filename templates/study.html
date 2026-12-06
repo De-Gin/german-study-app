@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{{ wordlist.name }} · German Study</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <div>
+      <a href="{{ url_for('index') }}" class="back-link">← Back</a>
+      <h1>{{ wordlist.name }}</h1>
+    </div>
+    <div class="stats">{{ wordlist.words|length }} words</div>
+  </header>
+
+  <div class="modes">
+    <button class="mode-btn active" data-mode="flashcards">Flashcards</button>
+    <button class="mode-btn" data-mode="multiple">Multiple choice</button>
+    <button class="mode-btn" data-mode="typing">Typing</button>
+    <button class="mode-btn" data-mode="test">Test</button>
+  </div>
+
+  <div class="controls-bar">
+    <div class="direction-toggle">
+      <button class="dir-btn active" data-dir="de-en">DE → EN</button>
+      <button class="dir-btn" data-dir="en-de">EN → DE</button>
+      <button class="dir-btn" data-dir="mixed">Mixed</button>
+    </div>
+    <div style="display: flex; gap: 8px;">
+      <button class="small-btn" id="shuffleBtn">Shuffle</button>
+      <button class="small-btn" id="listBtn">View list</button>
+    </div>
+  </div>
+
+  <div id="content"></div>
+</div>
+
+<script>
+  const LIST_ID = {{ list_id|tojson }};
+  const WORDS = {{ wordlist.words|tojson }};
+</script>
+
+<script src="{{ url_for('static', filename='js/quiz.js') }}"></script>
+<script src="{{ url_for('static', filename='js/test.js') }}"></script>
+<script src="{{ url_for('static', filename='js/core.js') }}"></script>
+
+</body>
+</html>

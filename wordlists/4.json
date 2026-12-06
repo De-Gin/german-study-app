@@ -1,0 +1,265 @@
+{
+  "name": "Kapitel 4",
+  "words": [
+    {
+      "de": "das Haus, die Häuser",
+      "en": "house"
+    },
+    {
+      "de": "das Heim, die Heime",
+      "en": "home, homes"
+    },
+    {
+      "de": "die Wohnung, die Wohnungen",
+      "en": "apartment"
+    },
+    {
+      "de": "das Zimmer, die Zimmer",
+      "en": "room, rooms"
+    },
+    {
+      "de": "der Altbau, im Altbau",
+      "en": "old building"
+    },
+    {
+      "de": "der Neubau, im Neubau",
+      "en": "new building"
+    },
+    {
+      "de": "die Altbauwohnung, in der Altbauwohnung",
+      "en": "the apartment in an older building"
+    },
+    {
+      "de": "die Neubauwohnung, in der Neubauwohnung",
+      "en": "the apartment in a new building"
+    },
+    {
+      "de": "das Studentenwohnheim, im Studentenwohnheim",
+      "en": "the dormitory, in the dormitory"
+    },
+    {
+      "de": "das Hochhaus, im Hochhaus",
+      "en": "the skyscraper, in the skyscraper"
+    },
+    {
+      "de": "in der Nähe",
+      "en": "nearby"
+    },
+    {
+      "de": "der Nachbar, die Nachbarn",
+      "en": "neighbor"
+    },
+    {
+      "de": "ruhig",
+      "en": "quiet"
+    },
+    {
+      "de": "brauchen",
+      "en": "to need"
+    },
+    {
+      "de": "laut / leise",
+      "en": "loud/quiet"
+    },
+    {
+      "de": "nett",
+      "en": "nice"
+    },
+    {
+      "de": "der Quadratmeter",
+      "en": "square meter"
+    },
+    {
+      "de": "mieten",
+      "en": "to rent"
+    },
+    {
+      "de": "die Miete",
+      "en": "rental fee"
+    },
+    {
+      "de": "das Esszimmer",
+      "en": "dining room"
+    },
+    {
+      "de": "das Wohnzimmer",
+      "en": "living room"
+    },
+    {
+      "de": "das Schlafzimmer",
+      "en": "bedroom"
+    },
+    {
+      "de": "das Arbeitszimmer",
+      "en": "workroom, study"
+    },
+    {
+      "de": "das Badezimmer, das Bad",
+      "en": "bathroom"
+    },
+    {
+      "de": "das Kinderzimmer",
+      "en": "children's room"
+    },
+    {
+      "de": "die Küche",
+      "en": "kitchen"
+    },
+    {
+      "de": "der Flur, der Korridor",
+      "en": "corridor"
+    },
+    {
+      "de": "der Balkon",
+      "en": "balcony"
+    },
+    {
+      "de": "der Keller",
+      "en": "basement"
+    },
+    {
+      "de": "das Treppenhaus",
+      "en": "staircase"
+    },
+    {
+      "de": "die Treppe",
+      "en": "stairs"
+    },
+    {
+      "de": "in der ersten, zweiten, dritten, vierten Etage",
+      "en": "in the first, second, third, fourth floor"
+    },
+    {
+      "de": "rechts",
+      "en": "to the right, on the right"
+    },
+    {
+      "de": "links",
+      "en": "to or on the left"
+    },
+    {
+      "de": "geradeaus",
+      "en": "straight ahead"
+    },
+    {
+      "de": "in der Mitte",
+      "en": "in the middle of"
+    },
+    {
+      "de": "unten",
+      "en": "downstairs"
+    },
+    {
+      "de": "oben",
+      "en": "upstairs"
+    },
+    {
+      "de": "die Wohnung besichtigen",
+      "en": "visit the apartment"
+    },
+    {
+      "de": "die Wohnung zeigen",
+      "en": "to show the apartment"
+    },
+    {
+      "de": "die Traumwohnung",
+      "en": "dream apartment"
+    },
+    {
+      "de": "nehmen",
+      "en": "to take"
+    },
+    {
+      "de": "nett / arrogant",
+      "en": "nice/arrogant"
+    },
+    {
+      "de": "ruhig / laut",
+      "en": "quiet/loud"
+    },
+    {
+      "de": "billig / teuer",
+      "en": "cheap/expensive"
+    },
+    {
+      "de": "hell / dunkel",
+      "en": "bright/dark"
+    },
+    {
+      "de": "lang / kurz",
+      "en": "long/short"
+    },
+    {
+      "de": "groß / klein",
+      "en": "big/small"
+    },
+    {
+      "de": "gemütlich / ungemütlich",
+      "en": "cozy/not cozy"
+    },
+    {
+      "de": "billig, günstig",
+      "en": "cheap, affordable"
+    },
+    {
+      "de": "die Waschmaschine",
+      "en": "washing machine"
+    },
+    {
+      "de": "die Spülmaschine",
+      "en": "dishwasher"
+    },
+    {
+      "de": "der Kühlschrank",
+      "en": "fridge"
+    },
+    {
+      "de": "der Gasherd, Elektroherd",
+      "en": "gas / electric stove"
+    },
+    {
+      "de": "sauber / dreckig",
+      "en": "clean/dirty"
+    },
+    {
+      "de": "der Umzug",
+      "en": "moving in a new apartment"
+    },
+    {
+      "de": "das Bett, die Betten",
+      "en": "bed"
+    },
+    {
+      "de": "der Kleiderschrank",
+      "en": "wardrobe"
+    },
+    {
+      "de": "der Sessel, die Sessel",
+      "en": "armchair"
+    },
+    {
+      "de": "der Fernseher, die Fernseher",
+      "en": "TV"
+    },
+    {
+      "de": "die Kommode, die Kommoden",
+      "en": "dresser"
+    },
+    {
+      "de": "das Sofa, die Sofas",
+      "en": "sofa"
+    },
+    {
+      "de": "der Teppich, die Teppiche",
+      "en": "carpet"
+    },
+    {
+      "de": "das Kissen, die Kissen",
+      "en": "pillow"
+    },
+    {
+      "de": "das Bücherregal, die Bücherregale",
+      "en": "bookshelf"
+    }
+  ]
+}

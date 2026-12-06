@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>German Study</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>German Study</h1>
+    <div class="stats">{{ lists|length }} word list{{ 's' if lists|length != 1 else '' }}</div>
+  </header>
+
+  <h2 class="section-heading">Your word lists</h2>
+
+  <div class="list-grid">
+    {% for id, wl in lists.items() %}
+    <a href="{{ url_for('study', list_id=id) }}" class="list-card">
+      <div class="list-card-name">{{ wl.name }}</div>
+      <div class="list-card-meta">{{ wl.words|length }} words</div>
+    </a>
+    {% endfor %}
+  </div>
+
+  <h2 class="section-heading">Create a new list</h2>
+
+  <div class="create-card">
+    <div class="form-row">
+      <label>Name</label>
+      <input type="text" id="newName" placeholder="e.g. Verbs - chapter 3" />
+    </div>
+    <div class="form-row">
+      <label>ID</label>
+      <input type="text" id="newId" placeholder="lowercase, no spaces, e.g. verbs-ch3" />
+      <div class="form-hint">Used in the URL. Letters, numbers, dashes.</div>
+    </div>
+    <div class="form-row">
+      <label>Words (one pair per line: <code>German | English</code>)</label>
+      <textarea id="newWords" rows="10" placeholder="die Altstadt | old town&#10;die Brücke | bridge&#10;der Dom | cathedral"></textarea>
+      <div class="form-hint">You can also paste alternating lines (German on one line, English on the next).</div>
+    </div>
+    <div class="form-row form-actions">
+      <button class="btn-primary" id="createBtn">Create list</button>
+      <span id="createMsg"></span>
+    </div>
+  </div>
+</div>
+
+<script>
+  function parseWords(text) {
+    const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+    const words = [];
+
+    const hasPipes = lines.some(l => l.includes("|"));
+    if (hasPipes) {
+      for (const line of lines) {
+        if (!line.includes("|")) continue;
+        const [de, en] = line.split("|").map(s => s.trim());
+        if (de && en) words.push({ de, en });
+      }
+      return words;
+    }
+
+    for (let i = 0; i + 1 < lines.length; i += 2) {
+      words.push({ de: lines[i], en: lines[i + 1] });
+    }
+    return words;
+  }
+
+  document.getElementById('createBtn').addEventListener('click', async () => {
+    const name = document.getElementById('newName').value.trim();
+    const id = document.getElementById('newId').value.trim().toLowerCase();
+    const text = document.getElementById('newWords').value;
+    const msg = document.getElementById('createMsg');
+
+    if (!name || !id || !text.trim()) {
+      msg.textContent = 'Please fill in all fields.';
+      msg.className = 'form-msg error';
+      return;
+    }
+
+    const words = parseWords(text);
+    if (!words.length) {
+      msg.textContent = 'No valid word pairs found.';
+      msg.className = 'form-msg error';
+      return;
+    }
+
+    const res = await fetch('/api/lists', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id, name, words }),
+    });
+
+    if (res.ok) {
+      msg.textContent = 'Created. Reloading...';
+      msg.className = 'form-msg success';
+      setTimeout(() => window.location.reload(), 600);
+    } else {
+      const err = await res.json();
+      msg.textContent = err.error || 'Could not create list.';
+      msg.className = 'form-msg error';
+    }
+  });
+</script>
+
+</body>
+</html>
